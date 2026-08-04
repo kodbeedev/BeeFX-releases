@@ -59,21 +59,27 @@ export as an mp4.
   effects become editable layers rather than a black box.
 - **Saves any scene back out as a template**, so a look you built can be reused
   over any song and handed to someone else.
+- **Five ways to draw the spectrum** — bars, a ring, a polygon, a continuous
+  wave, or a ribbon.
 - **Bengali, Hindi and English lyrics**, with karaoke-style highlighting timed
   against the audio, and legacy Bijoy text converted to Unicode.
 - **Beat detection** drives flash, shake, zoom and colour-pulse without manual
   keyframing.
-- **Exports HD, Full HD, 2K and 4K** in landscape, portrait, square or 4:3, and
-  can render several aspect ratios from one project in a single pass.
-- **A player as well as an editor** — library, queue, playlists, internet radio
-  and a ten-band equaliser.
+- **One tap to export for where it is going** — Reels, a feed post, YouTube, 4K
+  or small enough to send — with HD through 4K and every setting still there
+  under Advanced.
+- **A video can be the song**: pick a clip and BeeFX uses its soundtrack.
+- **A player as well as an editor** — library, queue, playlists and a ten-band
+  equaliser.
 
 ---
 
 ## Privacy
 
 BeeFX has no account, no sign-in and no analytics, and it works fully offline.
-Your songs, images, projects and videos stay on your device.
+Nothing here contacts a server unless you turn on cloud lyrics recognition with
+an API key of your own. Your songs, images, projects and videos stay on your
+device.
 
 **[Read the full privacy policy](PRIVACY.md)**
 

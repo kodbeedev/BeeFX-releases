@@ -41,16 +41,10 @@ Windows it uses no special permissions.
 
 ## When BeeFX uses the internet
 
-BeeFX works fully offline. There are exactly two features that make a network
-connection, and neither runs unless you use it:
+BeeFX works fully offline. There is exactly one feature that makes a network
+connection, and it does not run unless you turn it on:
 
-**1. Internet radio.** If you open the radio section, BeeFX downloads the
-public station directory from `https://dir.xiph.org/yp.xml`, and playing a
-station connects to that station's own stream. Those servers see the same
-information any web request carries, such as your IP address. BeeFX sends them
-nothing about you or your files.
-
-**2. Cloud lyrics recognition (optional, off by default).** If you turn it on
+**Cloud lyrics recognition (optional, off by default).** If you turn it on
 and enter your own API key in Settings, BeeFX uploads the audio you are
 transcribing to the OpenAI-compatible endpoint you configured — by default
 `https://api.openai.com/v1/audio/transcriptions` — and receives the recognised

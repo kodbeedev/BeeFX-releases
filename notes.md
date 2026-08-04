@@ -1,30 +1,56 @@
-The first public build of BeeFX.
+Easier to use, and five ways to draw a spectrum.
 
 ## Install
 
-**Windows 10/11, 64-bit** — download `BeeFX-1.0.0-windows-x64-setup.exe` and
-run it. One file, nothing to install first. It installs for your account only,
-so there is no administrator prompt. Windows may show *"Windows protected your
+**Windows 10/11, 64-bit** — download `BeeFX-1.1.0-windows-x64-setup.exe` and
+run it. One file, nothing to install first. Installing over 1.0.0 upgrades it
+in place and keeps your projects. Windows may show *"Windows protected your
 PC"* because the installer is not signed with a paid certificate yet; choose
 **More info → Run anyway**.
 
-**Android** — download `BeeFX-1.0.0-android.apk` and open it on your phone.
-Android warns about installing from an unknown source, which it does for
-anything not from the Play Store; allow it and the install continues.
+**Android** — download `BeeFX-1.1.0-android.apk` and open it on your phone.
 
-## What is in it
+## What changed
 
-- Opens Avee Player `.viz` templates as editable layers
-- Saves any scene back out as a template to reuse or share
-- Bengali, Hindi and English lyrics, with legacy Bijoy text converted to Unicode
-- Beat detection driving flash, shake, zoom and colour pulse
-- Exports HD, Full HD, 2K and 4K in landscape, portrait, square or 4:3
-- Batch export of several aspect ratios from one project
-- A music player too: library, queue, playlists, internet radio, equaliser
+**It opens on somewhere to start.** A row of looks with their previews, what
+you were last working on, and a New project button. Tapping a look asks which
+song and starts playing. The old first screen was a file browser, behind a
+question about where your music lives.
+
+**Tapping something selects it.** Selection used to be a tap within a few per
+cent of an invisible anchor point, so a full-frame image had one spot in the
+middle that worked and a caption in a corner could not be selected at all.
+Pinch and turn work on the canvas too.
+
+**Select a layer and the bottom row becomes what to do to it** — style, timing,
+duplicate, delete, done.
+
+**A layer opens on the few settings people change.** Particles offered
+forty-five controls at once; it offers seven, with the rest one tap away.
+Sizes and speeds offer named values — Small, Medium, Large — above the slider.
+
+**Five spectrum shapes**, not two: bars, ring, polygon of three to twelve
+sides, a continuous wave, and a ribbon mirrored about its own baseline.
+
+**Export asks where it is going** — Reels, a feed post, YouTube, 4K, or small
+enough to send — instead of six separate questions. Everything you could set
+before is still there under Advanced.
+
+**The preview shows what the frame is about to cut off**, so a title the beat
+pushes past the edge is visible rather than silently clipped.
+
+**A video can be the song.** Pick a clip and BeeFX uses its soundtrack.
+
+**Internet radio is gone.** With it goes the last thing that contacted a server
+on its own: nothing here reaches the network now unless you turn on cloud
+lyrics with an API key of your own.
+
+Upgrading also clears the previous version's files, which an install of 1.0.0
+was keeping — 128 MB became 61 MB.
 
 ## Notes
 
-BeeFX has no account, no sign-in and no analytics, and works offline. See the
+BeeFX has no account, no sign-in and no analytics. See the
 [privacy policy](https://github.com/kodbeedev/BeeFX-releases/blob/main/PRIVACY.md).
 
 Your projects live in `%APPDATA%\com.kodbee\beefx` on Windows and are left
