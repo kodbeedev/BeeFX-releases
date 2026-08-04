@@ -82,7 +82,7 @@ Your songs, images, projects and videos stay on your device.
 ## Getting help
 
 Something wrong, or something missing?
-[Open an issue](../../issues) or email **kodbee.com@gmail.com**.
+[Open an issue](../../issues) or email **info@kodbee.com**.
 
 ---
 
