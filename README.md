@@ -61,6 +61,10 @@ export as an mp4.
   over any song and handed to someone else.
 - **Five ways to draw the spectrum** — bars, a ring, a polygon, a continuous
   wave, or a ribbon.
+- **One workspace** — the materials, the picture, its settings and the
+  arrangement all on screen at once, on a desktop and in less room on a phone.
+- **A timeline you can read** — the song drawn as its own shape, so you can see
+  where a title belongs without playing the track to find out.
 - **Bengali, Hindi and English lyrics**, with karaoke-style highlighting timed
   against the audio, and legacy Bijoy text converted to Unicode.
 - **Beat detection** drives flash, shake, zoom and colour-pulse without manual

@@ -1,56 +1,61 @@
-Easier to use, and five ways to draw a spectrum.
+One workspace, and a timeline you can read.
 
 ## Install
 
-**Windows 10/11, 64-bit** — download `BeeFX-1.1.0-windows-x64-setup.exe` and
-run it. One file, nothing to install first. Installing over 1.0.0 upgrades it
-in place and keeps your projects. Windows may show *"Windows protected your
-PC"* because the installer is not signed with a paid certificate yet; choose
-**More info → Run anyway**.
+**Windows 10/11, 64-bit** — download `BeeFX-1.2.0-windows-x64-setup.exe` and
+run it. One file, nothing to install first. Windows may show *"Windows
+protected your PC"* because the installer is not signed with a paid
+certificate yet; choose **More info → Run anyway**.
 
-**Android** — download `BeeFX-1.1.0-android.apk` and open it on your phone.
+**Android** — download `BeeFX-1.2.0-android.apk` and open it on your phone.
+Android warns about installing from an unknown source, as it does for anything
+not from the Play Store.
 
 ## What changed
 
-**It opens on somewhere to start.** A row of looks with their previews, what
-you were last working on, and a New project button. Tapping a look asks which
-song and starts playing. The old first screen was a file browser, behind a
-question about where your music lives.
+**The editor stopped sending you somewhere else.** On a desktop it is one
+workspace: the materials down the left, the picture in the middle, its settings
+on the right, the arrangement across the bottom. Adding a song used to mean
+leaving the editor, finding the collection, choosing a track and coming back,
+with the scene you were working on somewhere behind you the whole time.
+
+**A timeline you can read without playing the track.** The song is drawn as its
+own shape — the quiet intro, where the drums come in, the gap before the last
+chorus — so you can see where a title belongs. Image and video layers carry
+their own picture along their bar.
+
+**The phone gets the same editor, in less room.** The timeline is on screen
+without being asked for; it used to appear only if you went looking for it. The
+materials are a tool called Add, and panels open below the picture, never over
+it.
+
+**Home is what you have made.** The app opens on your projects and the looks to
+start from. The library is still a room, with everything in it — renaming,
+deleting, scanning a folder, finding an export.
 
 **Tapping something selects it.** Selection used to be a tap within a few per
 cent of an invisible anchor point, so a full-frame image had one spot in the
-middle that worked and a caption in a corner could not be selected at all.
-Pinch and turn work on the canvas too.
-
-**Select a layer and the bottom row becomes what to do to it** — style, timing,
-duplicate, delete, done.
+middle that worked. Pinch and turn work on the canvas too.
 
 **A layer opens on the few settings people change.** Particles offered
-forty-five controls at once; it offers seven, with the rest one tap away.
-Sizes and speeds offer named values — Small, Medium, Large — above the slider.
+forty-five controls at once; it offers seven, with the rest one tap away. Sizes
+and speeds offer named values above the slider.
 
-**Five spectrum shapes**, not two: bars, ring, polygon of three to twelve
-sides, a continuous wave, and a ribbon mirrored about its own baseline.
+**Five spectrum shapes** — bars, ring, polygon, wave, ribbon.
 
 **Export asks where it is going** — Reels, a feed post, YouTube, 4K, or small
-enough to send — instead of six separate questions. Everything you could set
-before is still there under Advanced.
-
-**The preview shows what the frame is about to cut off**, so a title the beat
-pushes past the edge is visible rather than silently clipped.
+enough to send — instead of six separate questions.
 
 **A video can be the song.** Pick a clip and BeeFX uses its soundtrack.
 
-**Internet radio is gone.** With it goes the last thing that contacted a server
-on its own: nothing here reaches the network now unless you turn on cloud
-lyrics with an API key of your own.
-
-Upgrading also clears the previous version's files, which an install of 1.0.0
-was keeping — 128 MB became 61 MB.
+Also: an install is 61 MB rather than 128, because releases were carrying a
+67 MB debug artefact that nothing loaded.
 
 ## Notes
 
-BeeFX has no account, no sign-in and no analytics. See the
+BeeFX has no account, no sign-in and no analytics, and works offline. Nothing
+here contacts a server unless you turn on cloud lyrics recognition with an API
+key of your own. See the
 [privacy policy](https://github.com/kodbeedev/BeeFX-releases/blob/main/PRIVACY.md).
 
 Your projects live in `%APPDATA%\com.kodbee\beefx` on Windows and are left
