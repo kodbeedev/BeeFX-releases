@@ -1,55 +1,44 @@
-One workspace, and a timeline you can read.
+A professional editor, built on the same workspace.
 
 ## Install
 
-**Windows 10/11, 64-bit** — download `BeeFX-1.2.0-windows-x64-setup.exe` and
-run it. One file, nothing to install first. Windows may show *"Windows
-protected your PC"* because the installer is not signed with a paid
+**Windows 10/11, 64-bit** — download `BeeFX-1.0.0-windows-x64-setup.exe` and
+run it. One file: the app, the ffmpeg it renders with, and the Visual C++
+runtime it links against — nothing to install first. Windows may show
+*"Windows protected your PC"* because the installer is not signed with a paid
 certificate yet; choose **More info → Run anyway**.
 
-**Android** — download `BeeFX-1.2.0-android.apk` and open it on your phone.
+**Android** — download `BeeFX-1.0.0-android.apk` and open it on your phone.
 Android warns about installing from an unknown source, as it does for anything
 not from the Play Store.
 
-## What changed
+## What's in this release
 
-**The editor stopped sending you somewhere else.** On a desktop it is one
-workspace: the materials down the left, the picture in the middle, its settings
-on the right, the arrangement across the bottom. Adding a song used to mean
-leaving the editor, finding the collection, choosing a track and coming back,
-with the scene you were working on somewhere behind you the whole time.
+**Transitions, keyframes and layer presets.** A clip can dissolve, dip, slide
+or wipe into the one before it, timed against the footage rather than typed in
+seconds. Any value on a layer can carry keys, moved and eased like every other
+setting. A look can be saved from one layer and applied to another.
 
-**A timeline you can read without playing the track.** The song is drawn as its
-own shape — the quiet intro, where the drums come in, the gap before the last
-chorus — so you can see where a title belongs. Image and video layers carry
-their own picture along their bar.
+**Six spectrum looks, with real customisation.** Bars, ring, polygon, wave,
+ribbon and neon — with colour taken from the artwork, glow, and lighting
+controls that mean something, not a wall of sliders.
 
-**The phone gets the same editor, in less room.** The timeline is on screen
-without being asked for; it used to appear only if you went looking for it. The
-materials are a tool called Add, and panels open below the picture, never over
-it.
+**Lyrics, simplified.** Font choice, professional styles and animation, in far
+fewer taps than the panel used to take.
 
-**Home is what you have made.** The app opens on your projects and the looks to
-start from. The library is still a room, with everything in it — renaming,
-deleting, scanning a folder, finding an export.
+**A timing choice, not a fixed default.** A clip shorter than the track can
+play once and hold, or repeat to fill it — the choice is on the layer, not
+buried in a setting nobody finds. Audio clips can loop the same way.
 
-**Tapping something selects it.** Selection used to be a tap within a few per
-cent of an invisible anchor point, so a full-frame image had one spot in the
-middle that worked. Pinch and turn work on the canvas too.
+**Rendering that finishes, and can be stopped.** Frame prefetch keeps a video
+background from crawling; cancelling actually cancels, mid-frame; the app
+warns before an action would throw a render away.
 
-**A layer opens on the few settings people change.** Particles offered
-forty-five controls at once; it offers seven, with the rest one tap away. Sizes
-and speeds offer named values above the slider.
+**One workspace throughout.** The materials down the left, the picture in the
+middle, its settings on the right, the arrangement across the bottom — nothing
+sends you somewhere else to add a song or choose an effect.
 
-**Five spectrum shapes** — bars, ring, polygon, wave, ribbon.
-
-**Export asks where it is going** — Reels, a feed post, YouTube, 4K, or small
-enough to send — instead of six separate questions.
-
-**A video can be the song.** Pick a clip and BeeFX uses its soundtrack.
-
-Also: an install is 61 MB rather than 128, because releases were carrying a
-67 MB debug artefact that nothing loaded.
+**Kodbee branding**, and a developer page in Settings.
 
 ## Notes
 
